@@ -1,0 +1,5 @@
+# Assets
+
+Place static media here when needed for non-public module imports.
+
+Public URLs should live under `/public` (for example `/public/assets/projects`).

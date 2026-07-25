@@ -1,0 +1,157 @@
+{
+  "site": {
+    "name": "Yash Kalaskar",
+    "title": "Yash Kalaskar | Full Stack Developer",
+    "description": "Full Stack Developer building scalable systems across Java, Spring Boot, Angular, and Node.js — from backend architecture to production-minded frontend engineering.",
+    "url": "https://example.com",
+    "ogImage": "/og.png",
+    "profileImage": "/assets/profile.jpg",
+    "profilePortraitImage": "/assets/profile-portrait.jpg",
+    "links": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com",
+      "email": "kalaskaryash096@gmail.com"
+    }
+  },
+  "copy": {
+    "heroRole": "Full Stack Developer",
+    "heroSummary": "Building scalable systems across Java, Spring Boot, and Angular — from backend architecture to production-minded frontend engineering.",
+    "about": [
+      "I design and ship full-stack systems end to end — Java, Spring Boot, and Node.js on the backend, Angular on the front, with an emphasis on clean data models and production-minded engineering.",
+      "This portfolio itself is a small demonstration of that: typed domain models, composable sections, and a cinematic UI layer (GSAP, Motion, Three.js) built on top without touching the underlying architecture."
+    ]
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "Smart Parking Management using OCR",
+      "description": "OCR-based smart parking system with automated number plate detection, charge calculation, and receipt generation.",
+      "longDescription": "Built using Spring Boot, Angular, and MySQL. Integrated Python EasyOCR for vehicle number plate detection, with parking charge calculation and automated PDF receipt generation.",
+      "image": "/assets/projects/placeholder.svg",
+      "tags": ["Spring Boot", "Angular", "REST APIs", "MySQL", "EasyOCR"],
+      "featured": true,
+      "architecture": [
+        { "id": "capture", "label": "Vehicle Entry/Exit", "description": "Number plate capture" },
+        { "id": "ocr", "label": "Python · EasyOCR", "description": "Number plate detection" },
+        { "id": "api", "label": "Spring Boot + Angular", "description": "Charge calculation & receipts" },
+        { "id": "db", "label": "MySQL", "description": "Parking & billing records" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Quotation Management System",
+      "description": "Full-stack quotation management system with efficient search and filtering over RESTful APIs.",
+      "longDescription": "Developed a full-stack quotation management system using Angular, Node.js, and MySQL. Built RESTful APIs with efficient data handling, search, and filtering features.",
+      "image": "/assets/projects/placeholder.svg",
+      "tags": ["Angular 17", "Bootstrap", "Node.js", "MySQL", "Git", "GitHub"],
+      "featured": true,
+      "architecture": [
+        { "id": "ui", "label": "Angular 17 Frontend", "description": "Quotation UI with Bootstrap" },
+        { "id": "api", "label": "Node.js REST API", "description": "Data handling, search & filtering" },
+        { "id": "db", "label": "MySQL", "description": "Persistence layer" }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "1",
+      "company": "TRONSoftech Pvt. Ltd.",
+      "role": "Full Stack Web Developer",
+      "location": "Pune, IN",
+      "startDate": "Feb 2025",
+      "endDate": "Sep 2025",
+      "description": [
+        "Gained hands-on experience in full-stack web development using Angular and Node.js.",
+        "Implemented MySQL database schemas with relationships and performed CRUD operations.",
+        "Worked with Git and GitHub for version control and team collaboration.",
+        "Followed Agile development practices, contributing to sprint planning and regular code reviews."
+      ],
+      "technologies": ["Angular", "Node.js", "MySQL", "Git", "GitHub"]
+    },
+    {
+      "id": "2",
+      "company": "Vescript ITS Pvt. Ltd.",
+      "role": "Angular Developer Intern",
+      "location": "Pune, IN",
+      "startDate": "Sept 2024",
+      "endDate": "Feb 2025",
+      "description": [
+        "Built dynamic, responsive web applications using Angular 17, TypeScript, and Bootstrap.",
+        "Implemented reusable standalone components, services, and routing for a modular application structure."
+      ],
+      "technologies": ["Angular", "TypeScript", "Bootstrap"]
+    }
+  ],
+  "education": [
+    {
+      "id": "1",
+      "institution": "JSPM's ICOER, Wagholi",
+      "degree": "Bachelor of Computer Engineering",
+      "field": "Pune",
+      "startDate": "2022",
+      "endDate": "2026",
+      "description": "CGPA: 8.5"
+    },
+    {
+      "id": "2",
+      "institution": "ShreeMangesh Memorial International School and Jr. College",
+      "degree": "Higher Secondary Education (Class 12)",
+      "field": "Daund",
+      "startDate": "2021",
+      "endDate": "2022",
+      "description": "Percentage: 86%"
+    },
+    {
+      "id": "3",
+      "institution": "Rayat Shikshan Sanstha",
+      "degree": "Secondary School Certificate (Class 10)",
+      "field": "Tandali",
+      "startDate": "2019",
+      "endDate": "2020",
+      "description": "Percentage: 93% · First Rank Holder"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "1",
+      "title": "Angular Certification — Fundamentals & Advanced Angular",
+      "issuer": "Udemy"
+    },
+    {
+      "id": "2",
+      "title": "Training & Placement Cell Coordinator",
+      "issuer": "Training and Placement Cell"
+    },
+    {
+      "id": "3",
+      "title": "Award of Honour",
+      "issuer": "Quality Event Management"
+    }
+  ],
+  "skills": [
+    { "id": "1", "name": "Java", "category": "backend", "level": "expert" },
+    { "id": "2", "name": "TypeScript", "category": "frontend", "level": "advanced" },
+    { "id": "3", "name": "Python", "category": "backend", "level": "advanced" },
+    { "id": "4", "name": "Angular", "category": "frontend", "level": "expert" },
+    { "id": "5", "name": "Node.js", "category": "backend", "level": "advanced" },
+    { "id": "6", "name": "Spring Boot", "category": "backend", "level": "advanced" },
+    { "id": "7", "name": "Spring MVC", "category": "backend", "level": "intermediate" },
+    { "id": "8", "name": "NLP", "category": "other", "level": "intermediate" },
+    { "id": "9", "name": "MySQL", "category": "database", "level": "advanced" },
+    { "id": "10", "name": "MongoDB", "category": "database", "level": "intermediate" },
+    { "id": "11", "name": "Git", "category": "tools", "level": "expert" },
+    { "id": "12", "name": "GitHub", "category": "tools", "level": "expert" },
+    { "id": "13", "name": "VS Code", "category": "tools", "level": "advanced" },
+    { "id": "14", "name": "Postman", "category": "tools", "level": "advanced" },
+    { "id": "15", "name": "OpenAI API", "category": "other", "level": "intermediate" },
+    { "id": "16", "name": "EasyOCR", "category": "tools", "level": "advanced" }
+  ],
+  "github": {
+    "username": "yash",
+    "repositories": 42,
+    "followers": 128,
+    "following": 64,
+    "contributions": 1240
+  }
+}

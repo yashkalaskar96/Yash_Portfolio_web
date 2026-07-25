@@ -1,0 +1,9 @@
+export { HeroSection } from "./hero";
+export { AboutSection } from "./about";
+export { SkillsSection } from "./skills";
+export { ExperienceSection } from "./experience";
+export { ProjectsSection } from "./projects";
+export { EducationSection } from "./education";
+export { CertificatesSection } from "./certificates";
+export { GitHubSection } from "./github";
+export { ContactSection } from "./contact";

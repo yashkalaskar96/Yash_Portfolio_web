@@ -1,0 +1,5 @@
+# Ignore artifacts that may affect code style
+.next
+node_modules
+package-lock.json
+public
